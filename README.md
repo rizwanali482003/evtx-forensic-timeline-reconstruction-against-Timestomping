@@ -134,10 +134,3 @@ dir C:\Users\rajpo\Desktop\Forensic_Timeline_SLR\Forensic_Timeline_SLRoutputs\fi
 
 ---
 
-## 7. Upload to GitHub via Web Browser
-
-1. Open your repository on GitHub in your web browser.
-2. Click **Add file** -> **Upload files**.
-3. Upload your Python scripts (`check_files.py`, `run_experiments.py`, `make_figures.py`), `README.md`, `Exp3_Boundary_Audit.csv`, `run_manifest.json`, and all PNG files from `Forensic_Timeline_SLRoutputs\figures\`.
-4. Skip raw `.evtx` files if they exceed GitHub's `25 MB` browser upload limit (all SHA-256 hashes and record counts are already captured in `Table5_Dataset_SHA256_Parser_Audit.png`).
-5. Click **Commit changes**.
