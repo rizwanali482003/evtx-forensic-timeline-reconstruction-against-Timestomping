@@ -1,0 +1,150 @@
+{
+  "python_version": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.1",
+  "has_python_evtx": true,
+  "python_evtx_version": "installed",
+  "total_skipped_records": 3,
+  "exp2_total_records": 138,
+  "exp2_manually_labeled_records": 138,
+  "exp2_supervised_metrics_available": true,
+  "exp3_record_count": 1000,
+  "exp3_boundary_count": 7,
+  "exp3_boundary_detected_count": 7,
+  "exp3_boundary_missed_count": 0,
+  "exp3_enumeration_order_matches_record_id": true,
+  "altered_dataset_csv": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRoutputs\\Altered_System_Timestomped_Dataset.csv",
+  "altered_dataset_sha256": "998357586bd34aebab826b394ef29986203fb527bfa5c2d9fd45793e9e5d469f",
+  "exp2_verify_candidates_csv": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRoutputs\\Exp2_Records_To_Verify.csv",
+  "exp3_boundary_audit_csv": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRoutputs\\Exp3_Boundary_Audit.csv",
+  "complete_excel_output": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRoutputs\\Complete_3Dataset_Research_Results.xlsx",
+  "final_excel_output": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRoutputs\\Final_Validated_Results.xlsx",
+  "figures_dir": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRoutputs\\figures",
+  "audits": [
+    {
+      "file": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRdata\\System.evtx",
+      "file_name": "System.evtx",
+      "exists": true,
+      "sha256": "f7b6b86bc308c50adc5a63ce2d0e9a11c9607cf57c7042b13d0eef6890ff8a8a",
+      "max_raw_records_limit": 5000,
+      "truncated_by_limit": true,
+      "raw_records_examined": 5000,
+      "parsed_records": 5000,
+      "skipped_records": 0,
+      "nat_timestamp_records": 0,
+      "missing_record_id_records": 0,
+      "duplicate_record_ids": 0,
+      "error_reasons_summary": {},
+      "sample_errors": []
+    },
+    {
+      "file": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRdata\\Security.evtx",
+      "file_name": "Security.evtx",
+      "exists": true,
+      "sha256": "19963e9a8e157a574b8cef776356b98f8a3600e5efeda4c1b536e93ace36c547",
+      "max_raw_records_limit": 4000,
+      "truncated_by_limit": true,
+      "raw_records_examined": 4000,
+      "parsed_records": 4000,
+      "skipped_records": 0,
+      "nat_timestamp_records": 0,
+      "missing_record_id_records": 0,
+      "duplicate_record_ids": 0,
+      "error_reasons_summary": {},
+      "sample_errors": []
+    },
+    {
+      "file": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRdata\\DE_104_system_log_cleared.evtx",
+      "file_name": "DE_104_system_log_cleared.evtx",
+      "exists": true,
+      "sha256": "5579cdca073ee4864ea82d656aa2d25400b5c1e85b8e688db5d85f6dc558c2af",
+      "max_raw_records_limit": null,
+      "truncated_by_limit": false,
+      "raw_records_examined": 1,
+      "parsed_records": 0,
+      "skipped_records": 1,
+      "nat_timestamp_records": 0,
+      "missing_record_id_records": 0,
+      "duplicate_record_ids": 0,
+      "error_reasons_summary": {
+        "OverflowError": 1
+      },
+      "sample_errors": [
+        "OverflowError: Cannot convert Timestamp to nanoseconds without overflow. Use `.asm8.view('i8')` to cast represent Timestamp in its own unit (here, us)."
+      ]
+    },
+    {
+      "file": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRdata\\DE_1102_security_log_cleared.evtx",
+      "file_name": "DE_1102_security_log_cleared.evtx",
+      "exists": true,
+      "sha256": "a0615707b547a2ac254688fd725c3c590f62440fc9b7947c2843dd40498a39e8",
+      "max_raw_records_limit": null,
+      "truncated_by_limit": false,
+      "raw_records_examined": 112,
+      "parsed_records": 111,
+      "skipped_records": 1,
+      "nat_timestamp_records": 0,
+      "missing_record_id_records": 0,
+      "duplicate_record_ids": 0,
+      "error_reasons_summary": {
+        "OverflowError": 1
+      },
+      "sample_errors": [
+        "OverflowError: Cannot convert Timestamp to nanoseconds without overflow. Use `.asm8.view('i8')` to cast represent Timestamp in its own unit (here, us)."
+      ]
+    },
+    {
+      "file": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRdata\\DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "file_name": "DE_timestomp_and_dll_sideloading_and_RunPersist.evtx",
+      "exists": true,
+      "sha256": "ce94f2bd83c0adf2381afee0f3714b41aef4ae0997350b3aa039d7947865164c",
+      "max_raw_records_limit": null,
+      "truncated_by_limit": false,
+      "raw_records_examined": 23,
+      "parsed_records": 23,
+      "skipped_records": 0,
+      "nat_timestamp_records": 0,
+      "missing_record_id_records": 0,
+      "duplicate_record_ids": 0,
+      "error_reasons_summary": {},
+      "sample_errors": []
+    },
+    {
+      "file": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRdata\\Sysmon_12_DE_AntiForensics_MRU_DeleteKey.evtx",
+      "file_name": "Sysmon_12_DE_AntiForensics_MRU_DeleteKey.evtx",
+      "exists": true,
+      "sha256": "1eb4fc9d4fc6c4c36db7c4ec2ae5a6833e6cfb8d26e4c1f8d0653d5a78c533f3",
+      "max_raw_records_limit": null,
+      "truncated_by_limit": false,
+      "raw_records_examined": 3,
+      "parsed_records": 3,
+      "skipped_records": 0,
+      "nat_timestamp_records": 0,
+      "missing_record_id_records": 0,
+      "duplicate_record_ids": 0,
+      "error_reasons_summary": {},
+      "sample_errors": []
+    },
+    {
+      "file": "C:\\Users\\rajpo\\Desktop\\Forensic_Timeline_SLR\\Forensic_Timeline_SLRdata\\sysmon_2_11_evasion_timestomp_MACE.evtx",
+      "file_name": "sysmon_2_11_evasion_timestomp_MACE.evtx",
+      "exists": true,
+      "sha256": "1fd461647854d19cf9c813a419ffc728522507777e76d7a32150e58e746d43d6",
+      "max_raw_records_limit": null,
+      "truncated_by_limit": false,
+      "raw_records_examined": 2,
+      "parsed_records": 1,
+      "skipped_records": 1,
+      "nat_timestamp_records": 0,
+      "missing_record_id_records": 0,
+      "duplicate_record_ids": 0,
+      "error_reasons_summary": {
+        "OverflowError": 1
+      },
+      "sample_errors": [
+        "OverflowError: Cannot convert Timestamp to nanoseconds without overflow. Use `.asm8.view('i8')` to cast represent Timestamp in its own unit (here, us)."
+      ]
+    }
+  ]
+}
